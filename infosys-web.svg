@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" width="960" height="640">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D1F3C"/>
+      <stop offset="55%" stop-color="#191645"/>
+      <stop offset="100%" stop-color="#2D113C"/>
+    </linearGradient>
+    <linearGradient id="prism" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="640" fill="url(#bg)"/>
+  <circle cx="780" cy="140" r="210" fill="#34D399" fill-opacity="0.12"/>
+  <circle cx="180" cy="520" r="240" fill="#A855F7" fill-opacity="0.12"/>
+  <rect x="28" y="28" width="904" height="584" rx="18" fill="none" stroke="url(#prism)" stroke-opacity="0.7" stroke-width="2"/>
+  <rect x="42" y="42" width="876" height="556" rx="12" fill="none" stroke="#F8FAFC" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="480" y="130" text-anchor="middle" fill="#6EE7B7" font-family="Segoe UI, sans-serif" font-size="15" letter-spacing="6">CERTIFICATE PREVIEW</text>
+  <line x1="320" y1="158" x2="640" y2="158" stroke="url(#prism)" stroke-opacity="0.6" stroke-width="1.5"/>
+  <text x="480" y="242" text-anchor="middle" fill="#7DD3FC" font-family="Segoe UI, Arial, sans-serif" font-size="20" letter-spacing="4">INFOSYS</text>
+  <text x="480" y="308" text-anchor="middle" fill="#FFFFFF" font-family="Georgia, serif" font-size="38">HTML5, CSS3 and JavaScript</text>
+  <text x="480" y="378" text-anchor="middle" fill="#FDE68A" font-family="Georgia, serif" font-size="24">Awarded to Kavya M</text>
+  <text x="480" y="500" text-anchor="middle" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="15">Replace assets/certificates/infosys-web.svg (or update script.js) with your certificate image or PDF</text>
+</svg>
