@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Kavya M — Computer Science and Business Systems engineering student at Thiagarajar College of Engineering and Aspiring Software Engineer." />
+  <meta name="theme-color" content="#0B0E23" />
+  <title>Kavya M | Aspiring Software Engineer</title>
+
+  <!-- Performance: Preconnect for Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Animated colourful aurora backdrop & floating starlight particles -->
+  <div class="ambient-canvas" aria-hidden="true">
+    <div class="ambient-orb ambient-orb--cyan"></div>
+    <div class="ambient-orb ambient-orb--violet"></div>
+    <div class="ambient-orb ambient-orb--rose"></div>
+    <div class="ambient-orb ambient-orb--emerald"></div>
+    <canvas class="ambient-particles" id="ambientParticles"></canvas>
+    <div class="ambient-grid"></div>
+  </div>
+
+  <a class="skip-link" href="#home">Skip to content</a>
+
+  <!-- ==================== NAVIGATION BAR ==================== -->
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#home" class="brand-logo" aria-label="Kavya M Home">
+        <span class="brand-monogram" aria-hidden="true">KM</span>
+        <span class="brand-name">KAVYA M</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span class="nav-toggle-line"></span>
+        <span class="nav-toggle-line"></span>
+        <span class="nav-toggle-line"></span>
+      </button>
+
+      <div class="nav-menu-wrap" id="navMenu">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link is-active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#certifications" class="nav-link">Certifications</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero section" id="home" aria-labelledby="heroTitle">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-eyebrow">
+            <span class="gold-rule" aria-hidden="true"></span>
+            <p class="eyebrow-text">HELLO, I'M</p>
+          </div>
+
+          <h1 class="hero-title" id="heroTitle">KAVYA M</h1>
+          <p class="hero-role">Aspiring Software Engineer</p>
+
+          <p class="hero-description">
+            A passionate Computer Science and Business Systems student interested in building meaningful digital solutions through technology, creativity and continuous learning.
+          </p>
+
+          <div class="hero-actions">
+            <!-- Opens actual Resume PDF directly; replace assets/Kavya_M_Resume.pdf with your own PDF -->
+            <a
+              href="assets/Kavya_M_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+              data-config-resume="view"
+            >
+              <span>View My Resume</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                <path d="M7 17L17 7M17 7H8M17 7V16" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+
+            <a href="#projects" class="btn btn-secondary">
+              <span>Explore My Work</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                <path d="M12 5v14M5 12l7 7 7-7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero-socials" aria-label="Social Profiles">
+            <a
+              href="https://www.linkedin.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill"
+              aria-label="LinkedIn Profile"
+              data-config-link="linkedin"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+
+            <a
+              href="https://github.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill"
+              aria-label="GitHub Profile"
+              data-config-link="github"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2Z" />
+              </svg>
+              <span>GitHub</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-portrait-wrap reveal reveal-delay-1">
+          <div class="portrait-aura" aria-hidden="true"></div>
+          <div class="portrait-ring portrait-ring--outer" aria-hidden="true"></div>
+          <div class="portrait-ring portrait-ring--inner" aria-hidden="true"></div>
+
+          <figure class="portrait-frame">
+            <!-- Replace assets/profile-photo.jpg with your personal photograph -->
+            <img
+              src="assets/profile-photo.jpg"
+              alt="Portrait of Kavya M"
+              class="portrait-image"
+              data-config-photo
+              width="420"
+              height="420"
+            />
+          </figure>
+
+          <div class="portrait-badge glass-card">
+            <span class="portrait-badge-dot" aria-hidden="true"></span>
+            <span class="portrait-badge-text">CSBS &middot; Class of 2028</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+        <span class="scroll-cue-label">Scroll</span>
+        <span class="scroll-cue-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ==================== ABOUT ME ==================== -->
+    <section class="section" id="about" aria-labelledby="aboutTitle">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-kicker">01 &middot; Profile</span>
+          <h2 class="section-title" id="aboutTitle">About Me</h2>
+          <div class="section-divider" aria-hidden="true"></div>
+        </header>
+
+        <div class="about-grid">
+          <article class="about-narrative glass-card reveal">
+            <p class="about-lead">
+              I am a Computer Science and Business Systems engineering student at Thiagarajar College of Engineering. I enjoy exploring web technologies, developing practical applications and improving my programming skills. I believe in continuous learning, teamwork, creativity and turning ideas into useful solutions.
+            </p>
+
+            <div class="about-meta-row">
+              <div class="about-meta-item">
+                <span class="meta-label">Institution</span>
+                <span class="meta-value">Thiagarajar College of Engineering</span>
+              </div>
+              <div class="about-meta-item">
+                <span class="meta-label">Discipline</span>
+                <span class="meta-value">B.Tech &ndash; CSBS</span>
+              </div>
+            </div>
+
+            <div class="about-resume-row">
+              <a
+                href="assets/Kavya_M_Resume.pdf"
+                download="Kavya_M_Resume.pdf"
+                class="btn btn-primary"
+                data-config-resume="download"
+              >
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                  <path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 19h16" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span>Download Resume</span>
+              </a>
+            </div>
+          </article>
+
+          <div class="qualities-grid reveal reveal-delay-1" aria-label="Core Personal Qualities">
+            <div class="quality-card glass-card" data-accent="cyan">
+              <div class="quality-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h3 class="quality-title">Quick Learner</h3>
+            </div>
+
+            <div class="quality-card glass-card" data-accent="violet">
+              <div class="quality-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M9.5 9.5a2.5 2.5 0 0 1 5 0c0 1.5-2.5 2-2.5 3.5m0 3.25h.01" stroke-linecap="round" />
+                </svg>
+              </div>
+              <h3 class="quality-title">Problem Solver</h3>
+            </div>
+
+            <div class="quality-card glass-card" data-accent="rose">
+              <div class="quality-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" stroke-linecap="round" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" stroke-linecap="round" />
+                </svg>
+              </div>
+              <h3 class="quality-title">Team Player</h3>
+            </div>
+
+            <div class="quality-card glass-card" data-accent="emerald">
+              <div class="quality-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M3 3v5h5M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M16 16h5v5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h3 class="quality-title">Adaptable</h3>
+            </div>
+
+            <div class="quality-card glass-card" data-accent="amber">
+              <div class="quality-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M9 18h6M10 22h4M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5.76.76 1.23 1.52 1.41 2.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h3 class="quality-title">Creative Thinker</h3>
+            </div>
+
+            <div class="quality-card glass-card" data-accent="indigo">
+              <div class="quality-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke-linecap="round" />
+                  <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h3 class="quality-title">Consistent Learner</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TECHNICAL SKILLS ==================== -->
+    <section class="section section--alt" id="skills" aria-labelledby="skillsTitle">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-kicker">02 &middot; Capabilities</span>
+          <h2 class="section-title" id="skillsTitle">Technical Skills</h2>
+          <div class="section-divider" aria-hidden="true"></div>
+        </header>
+
+        <div class="skills-categories">
+          <!-- Category 1 -->
+          <div class="skill-category-panel glass-card reveal">
+            <div class="category-header">
+              <span class="category-index">01</span>
+              <div>
+                <h3 class="category-title">Programming and Web Technologies</h3>
+                <p class="category-subtitle">Core languages and database foundations for web engineering</p>
+              </div>
+            </div>
+
+            <ul class="skills-badge-grid" aria-label="Programming and Web Technologies">
+              <li class="skill-item">
+                <div class="skill-item-top">
+                  <span class="skill-code">&lt;/&gt;</span>
+                  <span class="skill-name">HTML</span>
+                </div>
+                <div class="skill-accent-track" aria-hidden="true"><span class="skill-accent-bar"></span></div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-item-top">
+                  <span class="skill-code">#</span>
+                  <span class="skill-name">CSS</span>
+                </div>
+                <div class="skill-accent-track" aria-hidden="true"><span class="skill-accent-bar"></span></div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-item-top">
+                  <span class="skill-code">JS</span>
+                  <span class="skill-name">JavaScript</span>
+                </div>
+                <div class="skill-accent-track" aria-hidden="true"><span class="skill-accent-bar"></span></div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-item-top">
+                  <span class="skill-code">PHP</span>
+                  <span class="skill-name">PHP</span>
+                </div>
+                <div class="skill-accent-track" aria-hidden="true"><span class="skill-accent-bar"></span></div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-item-top">
+                  <span class="skill-code">SQL</span>
+                  <span class="skill-name">MySQL</span>
+                </div>
+                <div class="skill-accent-track" aria-hidden="true"><span class="skill-accent-bar"></span></div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Category 2 -->
+          <div class="skill-category-panel glass-card reveal reveal-delay-1">
+            <div class="category-header">
+              <span class="category-index">02</span>
+              <div>
+                <h3 class="category-title">Tools</h3>
+                <p class="category-subtitle">Development environments, local servers, and design utilities</p>
+              </div>
+            </div>
+
+            <ul class="skills-badge-grid" aria-label="Development and Design Tools">
+              <li class="skill-item">
+                <div class="skill-item-top">
+                  <span class="skill-code">IDE</span>
+                  <span class="skill-name">Visual Studio Code</span>
+                </div>
+                <div class="skill-accent-track" aria-hidden="true"><span class="skill-accent-bar"></span></div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-item-top">
+                  <span class="skill-code">UI</span>
+                  <span class="skill-name">Figma</span>
+                </div>
+                <div class="skill-accent-track" aria-hidden="true"><span class="skill-accent-bar"></span></div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-item-top">
+                  <span class="skill-code">SRV</span>
+                  <span class="skill-name">XAMPP</span>
+                </div>
+                <div class="skill-accent-track" aria-hidden="true"><span class="skill-accent-bar"></span></div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-item-top">
+                  <span class="skill-code">GFX</span>
+                  <span class="skill-name">Canva</span>
+                </div>
+                <div class="skill-accent-track" aria-hidden="true"><span class="skill-accent-bar"></span></div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS ==================== -->
+    <section class="section" id="projects" aria-labelledby="projectsTitle">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-kicker">03 &middot; Selected Work</span>
+          <h2 class="section-title" id="projectsTitle">Projects</h2>
+          <div class="section-divider" aria-hidden="true"></div>
+        </header>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card glass-card tilt-card reveal" data-accent="rose">
+            <div class="project-card-top">
+              <span class="project-index">PROJECT 01</span>
+              <span class="project-type">Full Stack Web Application</span>
+            </div>
+
+            <h3 class="project-title">Blood Donor Availability System</h3>
+
+            <p class="project-description">
+              Developed using PHP, MySQL, HTML, CSS and JavaScript. Designed to help users find blood donors and manage blood donation requests.
+            </p>
+
+            <ul class="tech-tags" aria-label="Technologies used in Blood Donor Availability System">
+              <li class="tech-tag">PHP</li>
+              <li class="tech-tag">MySQL</li>
+              <li class="tech-tag">HTML</li>
+              <li class="tech-tag">CSS</li>
+              <li class="tech-tag">JavaScript</li>
+            </ul>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card glass-card tilt-card reveal reveal-delay-1" data-accent="cyan">
+            <div class="project-card-top">
+              <span class="project-index">PROJECT 02</span>
+              <span class="project-type">Frontend Platform</span>
+            </div>
+
+            <h3 class="project-title">Architect AI</h3>
+
+            <p class="project-description">
+              Developed a frontend using HTML, CSS and JavaScript. Includes dynamic space-planning matrices and mock AI-based layout processing. Designed as an architect networking and planning platform.
+            </p>
+
+            <ul class="tech-tags" aria-label="Technologies used in Architect AI">
+              <li class="tech-tag">HTML</li>
+              <li class="tech-tag">CSS</li>
+              <li class="tech-tag">JavaScript</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== INTERNSHIP EXPERIENCE ==================== -->
+    <section class="section section--alt" id="experience" aria-labelledby="experienceTitle">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-kicker">04 &middot; Industry Exposure</span>
+          <h2 class="section-title" id="experienceTitle">Internship Experience</h2>
+          <div class="section-divider" aria-hidden="true"></div>
+        </header>
+
+        <div class="experience-grid">
+          <article class="experience-card glass-card reveal">
+            <div class="experience-header">
+              <div>
+                <h3 class="experience-company">Marlion Technologies</h3>
+                <p class="experience-role">Frontend Development Internship</p>
+              </div>
+              <span class="duration-badge">Duration: 2 Weeks</span>
+            </div>
+          </article>
+
+          <article class="experience-card glass-card reveal reveal-delay-1">
+            <div class="experience-header">
+              <div>
+                <h3 class="experience-company">Ayantrix Solutions</h3>
+                <p class="experience-role">Full Stack Development Internship</p>
+              </div>
+              <span class="duration-badge">Duration: 2 Weeks</span>
+            </div>
+            <p class="experience-detail">
+              Worked on a Blood Donor System project.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CERTIFICATIONS ==================== -->
+    <section class="section" id="certifications" aria-labelledby="certificationsTitle">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-kicker">05 &middot; Credentials</span>
+          <h2 class="section-title" id="certificationsTitle">Certifications</h2>
+          <div class="section-divider" aria-hidden="true"></div>
+        </header>
+
+        <div class="certificates-grid">
+          <!-- Certificate 1 -->
+          <article class="certificate-card glass-card reveal">
+            <button
+              type="button"
+              class="certificate-preview-trigger"
+              data-cert-id="nptel"
+              aria-label="Preview NPTEL Analytics for Decision Making certificate"
+            >
+              <img
+                src="assets/certificates/nptel-analytics.svg"
+                alt="NPTEL Analytics for Decision Making certificate preview"
+                class="certificate-thumb"
+                loading="lazy"
+              />
+              <span class="certificate-hover-overlay">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span>Preview Certificate</span>
+              </span>
+            </button>
+
+            <div class="certificate-body">
+              <span class="certificate-issuer">NPTEL</span>
+              <h3 class="certificate-title">Analytics for Decision Making</h3>
+              <div class="certificate-actions">
+                <button type="button" class="btn-text" data-cert-id="nptel">Preview File</button>
+                <a
+                  href="#certifications"
+                  class="btn-text btn-text--gold"
+                  data-cert-link="nptel"
+                >
+                  <span>Credential Link</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                    <path d="M7 17L17 7M17 7H8M17 7V16" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Certificate 2 -->
+          <article class="certificate-card glass-card reveal reveal-delay-1">
+            <button
+              type="button"
+              class="certificate-preview-trigger"
+              data-cert-id="infosys"
+              aria-label="Preview Infosys HTML5, CSS3 and JavaScript certificate"
+            >
+              <img
+                src="assets/certificates/infosys-web.svg"
+                alt="Infosys HTML5, CSS3 and JavaScript certificate preview"
+                class="certificate-thumb"
+                loading="lazy"
+              />
+              <span class="certificate-hover-overlay">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span>Preview Certificate</span>
+              </span>
+            </button>
+
+            <div class="certificate-body">
+              <span class="certificate-issuer">Infosys</span>
+              <h3 class="certificate-title">HTML5, CSS3 and JavaScript</h3>
+              <div class="certificate-actions">
+                <button type="button" class="btn-text" data-cert-id="infosys">Preview File</button>
+                <a
+                  href="#certifications"
+                  class="btn-text btn-text--gold"
+                  data-cert-link="infosys"
+                >
+                  <span>Credential Link</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                    <path d="M7 17L17 7M17 7H8M17 7V16" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Certificate 3 -->
+          <article class="certificate-card glass-card reveal reveal-delay-2">
+            <button
+              type="button"
+              class="certificate-preview-trigger"
+              data-cert-id="microsoft"
+              aria-label="Preview Microsoft Introduction to Generative AI and Agents certificate"
+            >
+              <img
+                src="assets/certificates/microsoft-genai.svg"
+                alt="Microsoft Introduction to Generative AI and Agents certificate preview"
+                class="certificate-thumb"
+                loading="lazy"
+              />
+              <span class="certificate-hover-overlay">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span>Preview Certificate</span>
+              </span>
+            </button>
+
+            <div class="certificate-body">
+              <span class="certificate-issuer">Microsoft</span>
+              <h3 class="certificate-title">Introduction to Generative AI and Agents</h3>
+              <div class="certificate-actions">
+                <button type="button" class="btn-text" data-cert-id="microsoft">Preview File</button>
+                <a
+                  href="#certifications"
+                  class="btn-text btn-text--gold"
+                  data-cert-link="microsoft"
+                >
+                  <span>Credential Link</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                    <path d="M7 17L17 7M17 7H8M17 7V16" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EDUCATION ==================== -->
+    <section class="section section--alt" id="education" aria-labelledby="educationTitle">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-kicker">06 &middot; Academic Foundation</span>
+          <h2 class="section-title" id="educationTitle">Education</h2>
+          <div class="section-divider" aria-hidden="true"></div>
+        </header>
+
+        <div class="timeline reveal">
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="timeline-dot"></span>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-top">
+                <span class="timeline-period">Expected Graduation: 2028</span>
+                <span class="timeline-tag">Undergraduate Engineering</span>
+              </div>
+              <h3 class="timeline-institution">Thiagarajar College of Engineering</h3>
+              <p class="timeline-degree">B.Tech &ndash; Computer Science and Business Systems</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ACTIVITIES AND ACHIEVEMENTS ==================== -->
+    <section class="section" id="activities" aria-labelledby="activitiesTitle">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-kicker">07 &middot; Beyond Academics</span>
+          <h2 class="section-title" id="activitiesTitle">Activities &amp; Achievements</h2>
+          <div class="section-divider" aria-hidden="true"></div>
+        </header>
+
+        <div class="activities-grid">
+          <article class="activity-card glass-card reveal" data-accent="cyan">
+            <span class="activity-category">Athletics</span>
+            <h3 class="activity-title">Marathon participation</h3>
+          </article>
+
+          <article class="activity-card glass-card reveal reveal-delay-1" data-accent="amber">
+            <span class="activity-category">Achievement</span>
+            <h3 class="activity-title">First Prize in Kho-Kho</h3>
+          </article>
+
+          <article class="activity-card glass-card reveal reveal-delay-2" data-accent="emerald">
+            <span class="activity-category">Sports</span>
+            <h3 class="activity-title">Women's Cricket Team Member</h3>
+          </article>
+
+          <article class="activity-card glass-card reveal" data-accent="violet">
+            <span class="activity-category">Leadership</span>
+            <h3 class="activity-title">IEEE CIS &ndash; Office Bearer</h3>
+          </article>
+
+          <article class="activity-card glass-card reveal reveal-delay-1" data-accent="rose">
+            <span class="activity-category">Volunteering</span>
+            <h3 class="activity-title">YRC &ndash; Event Coordinator</h3>
+          </article>
+
+          <article class="activity-card glass-card reveal reveal-delay-2" data-accent="indigo">
+            <span class="activity-category">Leadership</span>
+            <h3 class="activity-title">English Club &ndash; Event Coordinator</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== RESUME BANNER ==================== -->
+    <section class="section resume-cta-section" aria-labelledby="resumeBannerTitle">
+      <div class="container">
+        <div class="resume-banner glass-card reveal">
+          <div class="resume-banner-copy">
+            <span class="section-kicker">Curriculum Vitae</span>
+            <h2 class="resume-banner-title" id="resumeBannerTitle">Ready to review my full profile?</h2>
+            <p class="resume-banner-text">
+              Download or view a PDF copy of my resume highlighting my education, technical skills, projects, internships, and certifications.
+            </p>
+          </div>
+          <div class="resume-banner-actions">
+            <a
+              href="assets/Kavya_M_Resume.pdf"
+              download="Kavya_M_Resume.pdf"
+              class="btn btn-primary"
+              data-config-resume="download"
+            >
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                <path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 19h16" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span>Download Resume</span>
+            </a>
+            <a
+              href="assets/Kavya_M_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+              data-config-resume="view"
+            >
+              <span>Open PDF</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section class="section section--alt" id="contact" aria-labelledby="contactTitle">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-kicker">08 &middot; Get In Touch</span>
+          <h2 class="section-title" id="contactTitle">Contact</h2>
+          <div class="section-divider" aria-hidden="true"></div>
+        </header>
+
+        <div class="contact-grid">
+          <aside class="contact-info glass-card reveal">
+            <h3 class="contact-heading">Connect with Kavya M</h3>
+            <p class="contact-intro">
+              Open to software engineering internships, collaborative student projects, and learning opportunities.
+            </p>
+
+            <div class="contact-details">
+              <div class="contact-detail-row">
+                <span class="contact-detail-label">Email</span>
+                <a
+                  href="mailto:kavyamurugan@gmail.com"
+                  class="contact-detail-value"
+                  id="contactEmailLink"
+                  data-config-email
+                >
+                  kavyamurugan@gmail.com
+                </a>
+              </div>
+
+              <div class="contact-detail-row">
+                <span class="contact-detail-label">LinkedIn</span>
+                <a
+                  href="https://www.linkedin.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-detail-value"
+                  data-config-link="linkedin"
+                >
+                  LinkedIn Profile
+                </a>
+              </div>
+
+              <div class="contact-detail-row">
+                <span class="contact-detail-label">GitHub</span>
+                <a
+                  href="https://github.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-detail-value"
+                  data-config-link="github"
+                >
+                  GitHub Profile
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-resume-box">
+              <a
+                href="assets/Kavya_M_Resume.pdf"
+                download="Kavya_M_Resume.pdf"
+                class="btn btn-outline-gold btn-full"
+                data-config-resume="download"
+              >
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                  <path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 19h16" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span>Download Resume (PDF)</span>
+              </a>
+            </div>
+          </aside>
+
+          <form class="contact-form glass-card reveal reveal-delay-1" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="contactName" class="form-label">Name</label>
+                <input
+                  type="text"
+                  id="contactName"
+                  name="name"
+                  class="form-input"
+                  placeholder="Your full name"
+                  required
+                  autocomplete="name"
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="contactEmail" class="form-label">Email</label>
+                <input
+                  type="email"
+                  id="contactEmail"
+                  name="email"
+                  class="form-input"
+                  placeholder="you@domain.com"
+                  required
+                  autocomplete="email"
+                />
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="contactSubject" class="form-label">Subject</label>
+              <input
+                type="text"
+                id="contactSubject"
+                name="subject"
+                class="form-input"
+                placeholder="Internship opportunity / Project inquiry"
+                required
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="contactMessage" class="form-label">Message</label>
+              <textarea
+                id="contactMessage"
+                name="message"
+                rows="5"
+                class="form-input form-textarea"
+                placeholder="Write your message here..."
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary" id="contactSubmitBtn">
+                <span>Send Message</span>
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                  <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+              <p class="form-note" id="formDeliveryNote">
+                Messages are sent directly to kavyamurugan@gmail.com.
+              </p>
+            </div>
+
+            <div class="form-status" id="formStatus" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-title">Kavya M | Aspiring Software Engineer</p>
+        <p class="footer-tagline">Designed with passion and purpose.</p>
+      </div>
+
+      <div class="footer-socials" aria-label="Footer Social Links">
+        <a
+          href="https://www.linkedin.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer-social-btn"
+          aria-label="LinkedIn"
+          data-config-link="linkedin"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+          </svg>
+        </a>
+
+        <a
+          href="https://github.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer-social-btn"
+          aria-label="GitHub"
+          data-config-link="github"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2Z" />
+          </svg>
+        </a>
+
+        <a
+          href="mailto:kavyamurugan@gmail.com"
+          class="footer-social-btn"
+          aria-label="Email"
+          data-config-email-icon
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+            <rect x="3" y="5" width="18" height="14" rx="2" />
+            <path d="m3 7 9 6 9-6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== CERTIFICATE PREVIEW MODAL ==================== -->
+  <div
+    class="modal-backdrop"
+    id="certificateModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalTitle"
+    hidden
+  >
+    <div class="modal-dialog glass-card">
+      <div class="modal-header">
+        <div>
+          <span class="modal-issuer" id="modalIssuer"></span>
+          <h3 class="modal-title" id="modalTitle"></h3>
+        </div>
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close certificate preview">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body" id="modalBody"></div>
+
+      <div class="modal-footer">
+        <a href="#certifications" class="btn btn-outline-gold" id="modalCredentialLink">
+          <span>Open Credential Link</span>
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+            <path d="M7 17L17 7M17 7H8M17 7V16" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
